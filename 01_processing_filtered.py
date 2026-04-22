@@ -1,3 +1,10 @@
+"""
+This script interpolates filtered velocity anomalies onto the native GLORYS curvilinear grid and subtracts them from the original velocity fields 
+to generate wave-free ocean circulation datasets. 
+The output is saved as NetCDF files and can be used to isolate the impact of mesoscale features (e.g., TIWs) on Lagrangian transport.
+
+@author: marina aguiar
+"""
 import xarray as xr
 import numpy as np
 from scipy.interpolate import griddata
